@@ -1,0 +1,6 @@
+iverilog -o output_file input.sv input_tb.sv
+vvp output_file
+gtkwave output_file.vcd
+
+$dumpfile("output_file.vcd"); // 这行告诉仿真器要创建一个叫这个名字的文件
+$dumpvars(0, input_tb); 

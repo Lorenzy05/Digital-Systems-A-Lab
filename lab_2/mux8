@@ -1,0 +1,165 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1110-g18392a46)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_000001650bb0bd00 .scope module, "mux8_tb" "mux8_tb" 2 4;
+ .timescale -9 -12;
+v000001650bb48c60_0 .net *"_ivl_10", 7 0, v000001650bbad470_0;  1 drivers
+v000001650bb48940_0 .net *"_ivl_16", 2 0, v000001650bbae0f0_0;  1 drivers
+v000001650bbad470_0 .var "d", 7 0;
+v000001650bbad830_0 .net "d0", 0 0, L_000001650bbada10;  1 drivers
+v000001650bbaee10_0 .net "d1", 0 0, L_000001650bbad330;  1 drivers
+v000001650bbad8d0_0 .net "d2", 0 0, L_000001650bbad970;  1 drivers
+v000001650bbad650_0 .net "d3", 0 0, L_000001650bbaef50;  1 drivers
+v000001650bbaeeb0_0 .net "d4", 0 0, L_000001650bbae2d0;  1 drivers
+v000001650bbad5b0_0 .net "d5", 0 0, L_000001650bbae4b0;  1 drivers
+v000001650bbad790_0 .net "d6", 0 0, L_000001650bbad6f0;  1 drivers
+v000001650bbadfb0_0 .net "d7", 0 0, L_000001650bbae870;  1 drivers
+v000001650bbae0f0_0 .var "s", 2 0;
+v000001650bbae7d0_0 .net "s0", 0 0, L_000001650bbad150;  1 drivers
+v000001650bbaec30_0 .net "s1", 0 0, L_000001650bbae910;  1 drivers
+v000001650bbad0b0_0 .net "s2", 0 0, L_000001650bbae190;  1 drivers
+v000001650bbad3d0_0 .net "y", 0 0, L_000001650bbae5f0;  1 drivers
+L_000001650bbae870 .part v000001650bbad470_0, 7, 1;
+L_000001650bbad6f0 .part v000001650bbad470_0, 6, 1;
+L_000001650bbae4b0 .part v000001650bbad470_0, 5, 1;
+L_000001650bbae2d0 .part v000001650bbad470_0, 4, 1;
+L_000001650bbaef50 .part v000001650bbad470_0, 3, 1;
+L_000001650bbad970 .part v000001650bbad470_0, 2, 1;
+L_000001650bbad330 .part v000001650bbad470_0, 1, 1;
+L_000001650bbada10 .part v000001650bbad470_0, 0, 1;
+L_000001650bbae190 .part v000001650bbae0f0_0, 2, 1;
+L_000001650bbae910 .part v000001650bbae0f0_0, 1, 1;
+L_000001650bbad150 .part v000001650bbae0f0_0, 0, 1;
+S_000001650bb0d010 .scope module, "dut" "mux8" 2 51, 3 1 0, S_000001650bb0bd00;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "d7";
+    .port_info 1 /INPUT 1 "d6";
+    .port_info 2 /INPUT 1 "d5";
+    .port_info 3 /INPUT 1 "d4";
+    .port_info 4 /INPUT 1 "d3";
+    .port_info 5 /INPUT 1 "d2";
+    .port_info 6 /INPUT 1 "d1";
+    .port_info 7 /INPUT 1 "d0";
+    .port_info 8 /INPUT 1 "s2";
+    .port_info 9 /INPUT 1 "s1";
+    .port_info 10 /INPUT 1 "s0";
+    .port_info 11 /OUTPUT 1 "y";
+v000001650bb490c0_0 .net *"_ivl_0", 0 0, L_000001650bbae690;  1 drivers
+v000001650bb49700_0 .net *"_ivl_10", 0 0, L_000001650bbad510;  1 drivers
+v000001650bb489e0_0 .net *"_ivl_2", 0 0, L_000001650bbad1f0;  1 drivers
+v000001650bb48f80_0 .net *"_ivl_4", 0 0, L_000001650bbae9b0;  1 drivers
+v000001650bb49340_0 .net *"_ivl_6", 0 0, L_000001650bbad290;  1 drivers
+v000001650bb493e0_0 .net *"_ivl_8", 0 0, L_000001650bbae550;  1 drivers
+v000001650bb49660_0 .net "d0", 0 0, L_000001650bbada10;  alias, 1 drivers
+v000001650bb497a0_0 .net "d1", 0 0, L_000001650bbad330;  alias, 1 drivers
+v000001650bb49480_0 .net "d2", 0 0, L_000001650bbad970;  alias, 1 drivers
+v000001650bb48e40_0 .net "d3", 0 0, L_000001650bbaef50;  alias, 1 drivers
+v000001650bb48a80_0 .net "d4", 0 0, L_000001650bbae2d0;  alias, 1 drivers
+v000001650bb49520_0 .net "d5", 0 0, L_000001650bbae4b0;  alias, 1 drivers
+v000001650bb48d00_0 .net "d6", 0 0, L_000001650bbad6f0;  alias, 1 drivers
+v000001650bb48ee0_0 .net "d7", 0 0, L_000001650bbae870;  alias, 1 drivers
+v000001650bb49020_0 .net "s0", 0 0, L_000001650bbad150;  alias, 1 drivers
+v000001650bb48b20_0 .net "s1", 0 0, L_000001650bbae910;  alias, 1 drivers
+v000001650bb495c0_0 .net "s2", 0 0, L_000001650bbae190;  alias, 1 drivers
+v000001650bb49840_0 .net "y", 0 0, L_000001650bbae5f0;  alias, 1 drivers
+L_000001650bbae690 .functor MUXZ 1, L_000001650bbad6f0, L_000001650bbae870, L_000001650bbad150, C4<>;
+L_000001650bbad1f0 .functor MUXZ 1, L_000001650bbae2d0, L_000001650bbae4b0, L_000001650bbad150, C4<>;
+L_000001650bbae9b0 .functor MUXZ 1, L_000001650bbad1f0, L_000001650bbae690, L_000001650bbae910, C4<>;
+L_000001650bbad290 .functor MUXZ 1, L_000001650bbad970, L_000001650bbaef50, L_000001650bbad150, C4<>;
+L_000001650bbae550 .functor MUXZ 1, L_000001650bbada10, L_000001650bbad330, L_000001650bbad150, C4<>;
+L_000001650bbad510 .functor MUXZ 1, L_000001650bbae550, L_000001650bbad290, L_000001650bbae910, C4<>;
+L_000001650bbae5f0 .functor MUXZ 1, L_000001650bbad510, L_000001650bbae9b0, L_000001650bbae190, C4<>;
+    .scope S_000001650bb0bd00;
+T_0 ;
+    %vpi_call 2 15 "$dumpfile", "wave_mux8_tb.vcd" {0 0 0};
+    %vpi_call 2 16 "$dumpvars", 32'sb00000000000000000000000000000000, S_000001650bb0bd00 {0 0 0};
+    %delay 0, 0;
+    %pushi/vec4 1, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 2, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 4, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 8, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 16, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 32, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 64, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 128, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %delay 50000, 0;
+    %pushi/vec4 0, 0, 8;
+    %store/vec4 v000001650bbad470_0, 0, 8;
+    %end;
+    .thread T_0;
+    .scope S_000001650bb0bd00;
+T_1 ;
+    %delay 0, 0;
+    %pushi/vec4 0, 0, 3;
+    %store/vec4 v000001650bbae0f0_0, 0, 3;
+    %delay 100000, 0;
+    %pushi/vec4 1, 0, 3;
+    %store/vec4 v000001650bbae0f0_0, 0, 3;
+    %delay 100000, 0;
+    %pushi/vec4 2, 0, 3;
+    %store/vec4 v000001650bbae0f0_0, 0, 3;
+    %delay 100000, 0;
+    %pushi/vec4 3, 0, 3;
+    %store/vec4 v000001650bbae0f0_0, 0, 3;
+    %delay 100000, 0;
+    %pushi/vec4 4, 0, 3;
+    %store/vec4 v000001650bbae0f0_0, 0, 3;
+    %delay 100000, 0;
+    %pushi/vec4 5, 0, 3;
+    %store/vec4 v000001650bbae0f0_0, 0, 3;
+    %delay 100000, 0;
+    %pushi/vec4 6, 0, 3;
+    %store/vec4 v000001650bbae0f0_0, 0, 3;
+    %delay 100000, 0;
+    %pushi/vec4 7, 0, 3;
+    %store/vec4 v000001650bbae0f0_0, 0, 3;
+    %end;
+    .thread T_1;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    ".\mux8_tb.sv";
+    ".\mux8.sv";

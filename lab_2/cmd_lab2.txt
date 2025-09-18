@@ -1,0 +1,35 @@
+// 生成 wave 的 例子
+iverilog -o output_file input.sv input_tb.sv
+vvp output_file
+gtkwave output_file.vcd
+// testbench 里面 第一个 initial begin 需要添加的代码
+$dumpfile("output_file.vcd"); // 这行告诉仿真器要创建一个叫这个名字的文件
+$dumpvars(0, input_tb); 
+
+
+// 仿真 mux8
+iverilog -o mux8_tb mux8_tb.sv mux8.sv
+vvp mux8_tb
+gtkwave wave_mux8_tb.vcd
+
+// 仿真 encoder8
+iverilog -o encoder8_tb encoder8_tb.sv encoder8.sv
+vvp encoder8_tb
+gtkwave wave_encoder8_tb.vcd
+
+// 仿真 switch2display
+iverilog -o switch2display_tb switch2display_tb.sv switch2display.sv encoder8.sv mux8.sv
+vvp switch2display_tb
+gtkwave wave_switch2display_tb.vcd
+
+
+
+// VCD 相关代码示例（加到各自 testbench 的 initial 块里）
+$dumpfile("wave_mux8_tb.vcd");      // mux8_tb.sv
+$dumpvars(0, mux8_tb);
+
+$dumpfile("wave_encoder8_tb.vcd");  // encoder8_tb.sv
+$dumpvars(0, encoder8_tb);
+
+$dumpfile("wave_switch2display_tb.vcd"); // switch2display_tb.sv
+$dumpvars(0, switch2display_tb);

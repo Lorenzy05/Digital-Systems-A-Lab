@@ -1,0 +1,154 @@
+$date
+	Wed Sep 17 13:41:00 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module prime_tb $end
+$var wire 1 ! xt $end
+$var reg 1 " at $end
+$var reg 1 # bt $end
+$var reg 1 $ ct $end
+$var reg 1 % dt $end
+$scope module dut $end
+$var wire 1 " a $end
+$var wire 1 # b $end
+$var wire 1 $ c $end
+$var wire 1 % d $end
+$var wire 1 ! x $end
+$var wire 1 & o3 $end
+$var wire 1 ' o2 $end
+$var wire 1 ( o1 $end
+$var wire 1 ) not_c $end
+$var wire 1 * not_b $end
+$var wire 1 + not_a $end
+$scope module i1 $end
+$var wire 1 " a $end
+$var wire 1 + y $end
+$upscope $end
+$scope module i2 $end
+$var wire 1 # a $end
+$var wire 1 * y $end
+$upscope $end
+$scope module i3 $end
+$var wire 1 $ a $end
+$var wire 1 ) y $end
+$upscope $end
+$scope module i4 $end
+$var wire 1 + a $end
+$var wire 1 $ b $end
+$var wire 1 % c $end
+$var wire 1 ( y $end
+$upscope $end
+$scope module i5 $end
+$var wire 1 # a $end
+$var wire 1 ) b $end
+$var wire 1 % c $end
+$var wire 1 ' y $end
+$upscope $end
+$scope module i6 $end
+$var wire 1 * a $end
+$var wire 1 $ b $end
+$var wire 1 % c $end
+$var wire 1 & y $end
+$upscope $end
+$scope module i7 $end
+$var wire 1 ( a $end
+$var wire 1 ' b $end
+$var wire 1 & c $end
+$var wire 1 ! y $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+1+
+1*
+1)
+1(
+1'
+1&
+0%
+0$
+0#
+0"
+0!
+$end
+#50000
+1%
+#100000
+0)
+1$
+0%
+#150000
+1!
+0(
+0&
+1%
+#200000
+0!
+1(
+1&
+0*
+1)
+1#
+0$
+0%
+#250000
+1!
+0'
+1%
+#300000
+0!
+1'
+0)
+1$
+0%
+#350000
+1!
+0(
+1%
+#400000
+0!
+1(
+0+
+1*
+1)
+1"
+0#
+0$
+0%
+#450000
+1%
+#500000
+0)
+1$
+0%
+#550000
+1!
+0&
+1%
+#600000
+0!
+1&
+0*
+1)
+1#
+0$
+0%
+#650000
+1!
+0'
+1%
+#700000
+0!
+1'
+0)
+1$
+0%
+#750000
+1%
