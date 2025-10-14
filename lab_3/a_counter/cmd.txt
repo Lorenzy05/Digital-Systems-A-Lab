@@ -1,0 +1,5 @@
+iverilog -g2012 -o counter.vvp counter_tb.sv counter.sv
+
+vvp counter.vvp
+
+gtkwave fsm_assignment.vcd

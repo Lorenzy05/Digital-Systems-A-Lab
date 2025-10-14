@@ -1,0 +1,5 @@
+iverilog -g2012 -o fsm_assignment.vvp fsm_assignment_tb.sv fsm_assignment.sv fsm_assignment_primitives.sv
+
+vvp fsm_assignment.vvp
+
+gtkwave fsm_assignment.vcd
